@@ -1,0 +1,196 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101827;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: #172438;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #55d6be;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #55d6be;
+}
+
+.hero {
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero span {
+    color: #55d6be;
+}
+
+.hero p {
+    color: #b9c5d6;
+    margin-bottom: 25px;
+}
+
+.section {
+    padding: 70px 8%;
+    min-height: 250px;
+}
+
+.section h2 {
+    text-align: center;
+    color: #55d6be;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: #1b2b42;
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+    margin-bottom: 20px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #52647a;
+    border-radius: 6px;
+    background: #101827;
+    color: white;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    color: #b9c5d6;
+}
+
+button {
+    background: #55d6be;
+    color: #101827;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+button:hover {
+    background: #36bda5;
+}
+
+#authMessage, #profileResult, #quizResult {
+    text-align: center;
+    margin-top: 20px;
+    color: #55d6be;
+}
+
+.question {
+    background: #253750;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.question label {
+    margin: 10px 0;
+    color: white;
+}
+
+.opportunity {
+    background: #1b2b42;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 750px;
+    border-radius: 10px;
+}
+
+.opportunity h3 {
+    color: #55d6be;
+    margin-bottom: 10px;
+}
+
+.opportunity p {
+    margin: 8px 0;
+    color: #c5d0df;
+}
+
+.match {
+    color: #55d6be;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #172438;
+    color: #b9c5d6;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
